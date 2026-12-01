@@ -1,75 +1,75 @@
 {
-  "updatedAt": "2026-11-29T20:37:55.112Z",
+  "updatedAt": "2026-12-01T02:22:05.145Z",
   "headlines": [
     {
-      "category": "Payments",
-      "title": "Intermex sues Western Union over merger agreement termination",
+      "category": "AI & Agentic Commerce",
+      "title": "AWS launches specialised AI for financial services",
       "source": "Finextra",
-      "date": "Nov 27, 2026",
-      "url": "https://www.finextra.com/newsarticle/48831/intermex-sues-western-union-over-merger-agreement-termination"
+      "date": "Dec 1, 2026",
+      "url": "https://www.finextra.com/newsarticle/48836/aws-launches-specialised-ai-for-financial-services"
+    },
+    {
+      "category": "Merchant Payments",
+      "title": "Euronet and Upgrade partner on revolving credit programmes",
+      "source": "Finextra",
+      "date": "Nov 30, 2026",
+      "url": "https://www.finextra.com/pressarticle/111808/euronet-and-upgrade-partner-on-revolving-credit-programmes"
+    },
+    {
+      "category": "AI & Agentic Commerce",
+      "title": "Your customers are asking AI before they come to you. Does your team know what to say?",
+      "source": "Finextra",
+      "date": "Nov 30, 2026",
+      "url": "https://www.finextra.com/blogposting/33621/your-customers-are-asking-ai-before-they-come-to-you-does-your-team-know-what-to-say"
+    },
+    {
+      "category": "Payments",
+      "title": "UAE-based fintech Ziina raises $52m",
+      "source": "Finextra",
+      "date": "Nov 30, 2026",
+      "url": "https://www.finextra.com/newsarticle/48835/uae-based-fintech-ziina-raises-52m"
     },
     {
       "category": "AI & Fintech",
-      "title": "The Instructions Nobody Gave",
+      "title": "Ghana limits bank withdrawals after 'agent swarm' cyber-attacks on banks",
       "source": "Finextra",
-      "date": "Nov 27, 2026",
-      "url": "https://www.finextra.com/blogposting/33592/the-instructions-nobody-gave"
+      "date": "Nov 30, 2026",
+      "url": "https://www.finextra.com/newsarticle/48834/ghana-limits-bank-withdrawals-after-agent-swarm-cyber-attacks-on-banks"
     },
     {
       "category": "Payments",
-      "title": "Sweden to join Eurosystem's T2 RTGS system",
+      "title": "Visa and Rally team on fuel and fleet payments across Europe",
       "source": "Finextra",
-      "date": "Nov 27, 2026",
-      "url": "https://www.finextra.com/newsarticle/48829/sweden-to-join-eurosystems-t2-rtgs-system"
+      "date": "Nov 30, 2026",
+      "url": "https://www.finextra.com/pressarticle/111807/visa-and-rally-team-on-fuel-and-fleet-payments-across-europe"
     },
     {
       "category": "Payments",
-      "title": "Lloyds app goes down",
+      "title": "Paybis appoints Tony Lees chief product officer",
       "source": "Finextra",
-      "date": "Nov 27, 2026",
-      "url": "https://www.finextra.com/newsarticle/48828/lloyds-app-goes-down"
-    },
-    {
-      "category": "AI & Agentic Commerce",
-      "title": "SAP may cut 10,000 jobs to make room for AI",
-      "source": "Finextra",
-      "date": "Nov 27, 2026",
-      "url": "https://www.finextra.com/newsarticle/48827/sap-may-cut-10000-jobs-to-make-room-for-ai"
+      "date": "Nov 30, 2026",
+      "url": "https://www.finextra.com/pressarticle/111806/paybis-appoints-tony-lees-chief-product-officer"
     },
     {
       "category": "Stablecoins & Digital Money",
-      "title": "Binance withdrawals back online after $6.3 bn loss in cyberattack",
+      "title": "Deutsche Bank wires Elliptic blockchain risk monitoring into crypto custody controls",
       "source": "Finextra",
-      "date": "Nov 27, 2026",
-      "url": "https://www.finextra.com/newsarticle/48826/binance-withdrawals-back-online-after-63-bn-loss-in-cyberattack"
+      "date": "Nov 30, 2026",
+      "url": "https://www.finextra.com/newsarticle/48833/deutsche-bank-wires-elliptic-blockchain-risk-monitoring-into-crypto-custody-controls"
     },
     {
       "category": "AI & Agentic Commerce",
-      "title": "Truelayer and Papa John’s transact AI-powered agentic Pay by Bank payment",
+      "title": "AI investment startup Supertake raises $20m",
       "source": "Finextra",
-      "date": "Nov 27, 2026",
-      "url": "https://www.finextra.com/newsarticle/48825/truelayer-and-papa-johns-transact-ai-powered-agentic-pay-by-bank-payment"
+      "date": "Nov 30, 2026",
+      "url": "https://www.finextra.com/newsarticle/48832/ai-investment-startup-supertake-raises-20m"
     },
     {
-      "category": "Payments",
-      "title": "Paysafe partners with The5ers to expand presence in prop trading space",
+      "category": "Stablecoins & Digital Money",
+      "title": "Paribu receives Turkish capital markets licence to expand beyond crypto",
       "source": "Finextra",
-      "date": "Nov 27, 2026",
-      "url": "https://www.finextra.com/pressarticle/111800/paysafe-partners-with-the5ers-to-expand-presence-in-prop-trading-space"
-    },
-    {
-      "category": "AI & Agentic Commerce",
-      "title": "Are AI assistants a threat or an opportunity for banks?",
-      "source": "Finextra",
-      "date": "Nov 27, 2026",
-      "url": "https://www.finextra.com/blogposting/33588/are-ai-assistants-a-threat-or-an-opportunity-for-banks"
-    },
-    {
-      "category": "AI & Agentic Commerce",
-      "title": "Three shifts that will define AI success in 2027: lessons from techUK and Brainstation",
-      "source": "Finextra",
-      "date": "Nov 27, 2026",
-      "url": "https://www.finextra.com/blogposting/33586/three-shifts-that-will-define-ai-success-in-2027-lessons-from-techuk-and-brainstation"
+      "date": "Nov 30, 2026",
+      "url": "https://www.finextra.com/pressarticle/111804/paribu-receives-turkish-capital-markets-licence-to-expand-beyond-crypto"
     }
   ]
 }
