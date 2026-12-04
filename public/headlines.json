@@ -1,75 +1,75 @@
 {
-  "updatedAt": "2026-12-03T15:06:17.499Z",
+  "updatedAt": "2026-12-04T20:55:46.438Z",
   "headlines": [
     {
-      "category": "Stablecoins & Digital Money",
-      "title": "US government's cryptography warning sends bitcoin crashing",
+      "category": "AI & Agentic Commerce",
+      "title": "HSBC redirects all tech efforts to cybersecurity amid AI fears - Sky News",
       "source": "Finextra",
-      "date": "Dec 3, 2026",
-      "url": "https://www.finextra.com/newsarticle/48850/us-governments-cryptography-warning-sends-bitcoin-crashing"
-    },
-    {
-      "category": "Merchant Payments",
-      "title": "AlphaSense secures $700m credit facility",
-      "source": "Finextra",
-      "date": "Dec 3, 2026",
-      "url": "https://www.finextra.com/pressarticle/111856/alphasense-secures-700m-credit-facility"
-    },
-    {
-      "category": "Stablecoins & Digital Money",
-      "title": "OpenTrade names Dan Appleton CFO",
-      "source": "Finextra",
-      "date": "Dec 3, 2026",
-      "url": "https://www.finextra.com/pressarticle/111854/opentrade-names-dan-appleton-cfo"
+      "date": "Dec 4, 2026",
+      "url": "https://www.finextra.com/newsarticle/48861/hsbc-redirects-all-tech-efforts-to-cybersecurity-amid-ai-fears---sky-news"
     },
     {
       "category": "AI & Agentic Commerce",
-      "title": "Anna Money launches AI agent for SMEs",
+      "title": "New York regulator seeks details of AI use in financial services",
       "source": "Finextra",
-      "date": "Dec 3, 2026",
-      "url": "https://www.finextra.com/pressarticle/111853/anna-money-launches-ai-agent-for-smes"
+      "date": "Dec 4, 2026",
+      "url": "https://www.finextra.com/newsarticle/48858/new-york-regulator-seeks-details-of-ai-use-in-financial-services"
     },
     {
-      "category": "AI & Agentic Commerce",
-      "title": "Compare the Market introduces agentic finance protocol to set rules for AI shopping",
+      "category": "Payments",
+      "title": "TransferGo joins call for Europe to commit long-term support to Ukraine",
       "source": "Finextra",
-      "date": "Dec 3, 2026",
-      "url": "https://www.finextra.com/pressarticle/111852/compare-the-market-introduces-agentic-finance-protocol-to-set-rules-for-ai-shopping"
+      "date": "Dec 4, 2026",
+      "url": "https://www.finextra.com/pressarticle/111869/transfergo-joins-call-for-europe-to-commit-long-term-support-to-ukraine"
     },
     {
-      "category": "Settlement & Treasury",
-      "title": "Plumery and 3 Degrees team up to simplify access to international payment and FX services",
+      "category": "Payments",
+      "title": "ACI Worldwide and Aevi partner to unify online and in-store payment orchestration",
       "source": "Finextra",
-      "date": "Dec 3, 2026",
-      "url": "https://www.finextra.com/pressarticle/111851/plumery-and-3-degrees-team-up-to-simplify-access-to-international-payment-and-fx-services"
-    },
-    {
-      "category": "Stablecoins & Digital Money",
-      "title": "Triple-A and OpenPayd connect stablecoin payments with local currency rails across UK and Europe",
-      "source": "Finextra",
-      "date": "Dec 3, 2026",
-      "url": "https://www.finextra.com/pressarticle/111850/triple-a-and-openpayd-connect-stablecoin-payments-with-local-currency-rails-across-uk-and-europe"
+      "date": "Dec 4, 2026",
+      "url": "https://www.finextra.com/pressarticle/111868/aci-worldwide-and-aevi-partner-to-unify-online-and-in-store-payment-orchestration"
     },
     {
       "category": "Stablecoins & Digital Money",
-      "title": "Tatra banka picks Tangany for crypto custody",
+      "title": "Thunes to buy Januar for cross-border stablecoin and fiat interoperability",
       "source": "Finextra",
-      "date": "Dec 3, 2026",
-      "url": "https://www.finextra.com/pressarticle/111848/tatra-banka-picks-tangany-for-crypto-custody"
+      "date": "Dec 4, 2026",
+      "url": "https://www.finextra.com/newsarticle/48857/thunes-to-buy-januar-for-cross-border-stablecoin-and-fiat-interoperability"
+    },
+    {
+      "category": "Payments",
+      "title": "ECB to reuse European Payments Council standards for digital euro",
+      "source": "Finextra",
+      "date": "Dec 4, 2026",
+      "url": "https://www.finextra.com/newsarticle/48856/ecb-to-reuse-european-payments-council-standards-for-digital-euro"
+    },
+    {
+      "category": "Stablecoins & Digital Money",
+      "title": "Onyze and CSC Group team on digital assets in Luxembourg",
+      "source": "Finextra",
+      "date": "Dec 4, 2026",
+      "url": "https://www.finextra.com/pressarticle/111867/onyze-and-csc-group-team-on-digital-assets-in-luxembourg"
+    },
+    {
+      "category": "Payments",
+      "title": "Kyrgyzstan's KICB goes live with in-house processing centre powered by Compass Plus Technologies",
+      "source": "Finextra",
+      "date": "Dec 4, 2026",
+      "url": "https://www.finextra.com/pressarticle/111866/kyrgyzstans-kicb-goes-live-with-in-house-processing-centre-powered-by-compass-plus-technologies"
     },
     {
       "category": "Settlement & Treasury",
-      "title": "PhotonPay to introduce seven-day settlement capability through Mastercard",
+      "title": "HBL, Belmoney and RemitONE bring remittances to Pakistan’s diaspora in Europe",
       "source": "Finextra",
-      "date": "Dec 3, 2026",
-      "url": "https://www.finextra.com/pressarticle/111846/photonpay-to-introduce-seven-day-settlement-capability-through-mastercard"
+      "date": "Dec 4, 2026",
+      "url": "https://www.finextra.com/pressarticle/111865/hbl-belmoney-and-remitone-bring-remittances-to-pakistans-diaspora-in-europe"
     },
     {
-      "category": "AI & Fintech",
-      "title": "Vyntra and Salv team on cross-bank fraud investigations",
+      "category": "Payments",
+      "title": "The first CASS 15 safeguarding audits are coming. Most of the work is already behind you.",
       "source": "Finextra",
-      "date": "Dec 3, 2026",
-      "url": "https://www.finextra.com/pressarticle/111845/vyntra-and-salv-team-on-cross-bank-fraud-investigations"
+      "date": "Dec 4, 2026",
+      "url": "https://www.finextra.com/blogposting/33659/the-first-cass-15-safeguarding-audits-are-coming-most-of-the-work-is-already-behind-you"
     }
   ]
 }
