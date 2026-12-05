@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-04T20:55:46.438Z",
+  "updatedAt": "2026-12-05T20:36:27.834Z",
   "headlines": [
+    {
+      "category": "Payments",
+      "title": "What the NSA's Post-Quantum Warning Means for Payments",
+      "source": "Finextra",
+      "date": "Dec 4, 2026",
+      "url": "https://www.finextra.com/blogposting/33665/what-the-nsas-post-quantum-warning-means-for-payments"
+    },
     {
       "category": "AI & Agentic Commerce",
       "title": "HSBC redirects all tech efforts to cybersecurity amid AI fears - Sky News",
@@ -63,13 +70,6 @@
       "source": "Finextra",
       "date": "Dec 4, 2026",
       "url": "https://www.finextra.com/pressarticle/111865/hbl-belmoney-and-remitone-bring-remittances-to-pakistans-diaspora-in-europe"
-    },
-    {
-      "category": "Payments",
-      "title": "The first CASS 15 safeguarding audits are coming. Most of the work is already behind you.",
-      "source": "Finextra",
-      "date": "Dec 4, 2026",
-      "url": "https://www.finextra.com/blogposting/33659/the-first-cass-15-safeguarding-audits-are-coming-most-of-the-work-is-already-behind-you"
     }
   ]
 }
