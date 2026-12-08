@@ -1,75 +1,75 @@
 {
-  "updatedAt": "2026-12-06T20:37:40.538Z",
+  "updatedAt": "2026-12-08T02:11:22.276Z",
   "headlines": [
     {
-      "category": "Payments",
-      "title": "What the NSA's Post-Quantum Warning Means for Payments",
+      "category": "Stablecoins & Digital Money",
+      "title": "UAE investment platform Sarwa raises $40m",
       "source": "Finextra",
-      "date": "Dec 4, 2026",
-      "url": "https://www.finextra.com/blogposting/33665/what-the-nsas-post-quantum-warning-means-for-payments"
+      "date": "Dec 8, 2026",
+      "url": "https://www.finextra.com/newsarticle/48867/uae-investment-platform-sarwa-raises-40m"
     },
     {
       "category": "AI & Agentic Commerce",
-      "title": "HSBC redirects all tech efforts to cybersecurity amid AI fears - Sky News",
+      "title": "ToltIQ brings AI-powered deal analysis to SmartRoom customers",
       "source": "Finextra",
-      "date": "Dec 4, 2026",
-      "url": "https://www.finextra.com/newsarticle/48861/hsbc-redirects-all-tech-efforts-to-cybersecurity-amid-ai-fears---sky-news"
+      "date": "Dec 7, 2026",
+      "url": "https://www.finextra.com/pressarticle/111880/toltiq-brings-ai-powered-deal-analysis-to-smartroom-customers"
+    },
+    {
+      "category": "Payments",
+      "title": "Entering Turkey as a Foreign Payment or E-Money Institution: Licensing, Capital and Data Rules",
+      "source": "Finextra",
+      "date": "Dec 7, 2026",
+      "url": "https://www.finextra.com/blogposting/33687/entering-turkey-as-a-foreign-payment-or-e-money-institution-licensing-capital-and-data-rules"
+    },
+    {
+      "category": "Stablecoins & Digital Money",
+      "title": "LCH completes tokenised collateral pilots",
+      "source": "Finextra",
+      "date": "Dec 7, 2026",
+      "url": "https://www.finextra.com/pressarticle/111879/lch-completes-tokenised-collateral-pilots"
+    },
+    {
+      "category": "AI & Fintech",
+      "title": "US Bank names Shankar Arumugavelu chief information and technology officer",
+      "source": "Finextra",
+      "date": "Dec 7, 2026",
+      "url": "https://www.finextra.com/newsarticle/48866/us-bank-names-shankar-arumugavelu-chief-information-and-technology-officer"
     },
     {
       "category": "AI & Agentic Commerce",
-      "title": "New York regulator seeks details of AI use in financial services",
+      "title": "Canada's Interac hit by AI-assisted security incident",
       "source": "Finextra",
-      "date": "Dec 4, 2026",
-      "url": "https://www.finextra.com/newsarticle/48858/new-york-regulator-seeks-details-of-ai-use-in-financial-services"
+      "date": "Dec 7, 2026",
+      "url": "https://www.finextra.com/newsarticle/48865/canadas-interac-hit-by-ai-assisted-security-incident"
     },
     {
-      "category": "Payments",
-      "title": "TransferGo joins call for Europe to commit long-term support to Ukraine",
+      "category": "AI & Agentic Commerce",
+      "title": "AlphaSense inks agreement with Deutsche Bank to deliver AI-powered market intelligence",
       "source": "Finextra",
-      "date": "Dec 4, 2026",
-      "url": "https://www.finextra.com/pressarticle/111869/transfergo-joins-call-for-europe-to-commit-long-term-support-to-ukraine"
-    },
-    {
-      "category": "Payments",
-      "title": "ACI Worldwide and Aevi partner to unify online and in-store payment orchestration",
-      "source": "Finextra",
-      "date": "Dec 4, 2026",
-      "url": "https://www.finextra.com/pressarticle/111868/aci-worldwide-and-aevi-partner-to-unify-online-and-in-store-payment-orchestration"
-    },
-    {
-      "category": "Stablecoins & Digital Money",
-      "title": "Thunes to buy Januar for cross-border stablecoin and fiat interoperability",
-      "source": "Finextra",
-      "date": "Dec 4, 2026",
-      "url": "https://www.finextra.com/newsarticle/48857/thunes-to-buy-januar-for-cross-border-stablecoin-and-fiat-interoperability"
-    },
-    {
-      "category": "Payments",
-      "title": "ECB to reuse European Payments Council standards for digital euro",
-      "source": "Finextra",
-      "date": "Dec 4, 2026",
-      "url": "https://www.finextra.com/newsarticle/48856/ecb-to-reuse-european-payments-council-standards-for-digital-euro"
-    },
-    {
-      "category": "Stablecoins & Digital Money",
-      "title": "Onyze and CSC Group team on digital assets in Luxembourg",
-      "source": "Finextra",
-      "date": "Dec 4, 2026",
-      "url": "https://www.finextra.com/pressarticle/111867/onyze-and-csc-group-team-on-digital-assets-in-luxembourg"
-    },
-    {
-      "category": "Payments",
-      "title": "Kyrgyzstan's KICB goes live with in-house processing centre powered by Compass Plus Technologies",
-      "source": "Finextra",
-      "date": "Dec 4, 2026",
-      "url": "https://www.finextra.com/pressarticle/111866/kyrgyzstans-kicb-goes-live-with-in-house-processing-centre-powered-by-compass-plus-technologies"
+      "date": "Dec 7, 2026",
+      "url": "https://www.finextra.com/pressarticle/111877/alphasense-inks-agreement-with-deutsche-bank-to-deliver-ai-powered-market-intelligence"
     },
     {
       "category": "Settlement & Treasury",
-      "title": "HBL, Belmoney and RemitONE bring remittances to Pakistan’s diaspora in Europe",
+      "title": "Banks invest in pan-European settlement platform for tokenised assets",
       "source": "Finextra",
-      "date": "Dec 4, 2026",
-      "url": "https://www.finextra.com/pressarticle/111865/hbl-belmoney-and-remitone-bring-remittances-to-pakistans-diaspora-in-europe"
+      "date": "Dec 7, 2026",
+      "url": "https://www.finextra.com/newsarticle/48864/banks-invest-in-pan-european-settlement-platform-for-tokenised-assets"
+    },
+    {
+      "category": "Stablecoins & Digital Money",
+      "title": "Lloyds launches private digital asset wallet for corporate clients",
+      "source": "Finextra",
+      "date": "Dec 7, 2026",
+      "url": "https://www.finextra.com/newsarticle/48863/lloyds-launches-private-digital-asset-wallet-for-corporate-clients"
+    },
+    {
+      "category": "Stablecoins & Digital Money",
+      "title": "UK sets 2028 target for tokenised market rules",
+      "source": "Finextra",
+      "date": "Dec 7, 2026",
+      "url": "https://www.finextra.com/newsarticle/48862/uk-sets-2028-target-for-tokenised-market-rules"
     }
   ]
 }
