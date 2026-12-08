@@ -1,75 +1,75 @@
 {
-  "updatedAt": "2026-12-08T02:11:22.276Z",
+  "updatedAt": "2026-12-08T23:36:12.531Z",
   "headlines": [
     {
-      "category": "Stablecoins & Digital Money",
-      "title": "UAE investment platform Sarwa raises $40m",
+      "category": "AI & Agentic Commerce",
+      "title": "LeapXpert brings governed AI agents into client WhatsApp and SMS conversations",
       "source": "Finextra",
       "date": "Dec 8, 2026",
-      "url": "https://www.finextra.com/newsarticle/48867/uae-investment-platform-sarwa-raises-40m"
-    },
-    {
-      "category": "AI & Agentic Commerce",
-      "title": "ToltIQ brings AI-powered deal analysis to SmartRoom customers",
-      "source": "Finextra",
-      "date": "Dec 7, 2026",
-      "url": "https://www.finextra.com/pressarticle/111880/toltiq-brings-ai-powered-deal-analysis-to-smartroom-customers"
+      "url": "https://www.finextra.com/pressarticle/111904/leapxpert-brings-governed-ai-agents-into-client-whatsapp-and-sms-conversations"
     },
     {
       "category": "Payments",
-      "title": "Entering Turkey as a Foreign Payment or E-Money Institution: Licensing, Capital and Data Rules",
+      "title": "Self Labs introduces Agent Vault",
       "source": "Finextra",
-      "date": "Dec 7, 2026",
-      "url": "https://www.finextra.com/blogposting/33687/entering-turkey-as-a-foreign-payment-or-e-money-institution-licensing-capital-and-data-rules"
+      "date": "Dec 8, 2026",
+      "url": "https://www.finextra.com/pressarticle/111902/self-labs-introduces-agent-vault"
     },
     {
-      "category": "Stablecoins & Digital Money",
-      "title": "LCH completes tokenised collateral pilots",
+      "category": "Payments",
+      "title": "MoneyGram moves 100% to the cloud",
       "source": "Finextra",
-      "date": "Dec 7, 2026",
-      "url": "https://www.finextra.com/pressarticle/111879/lch-completes-tokenised-collateral-pilots"
+      "date": "Dec 8, 2026",
+      "url": "https://www.finextra.com/pressarticle/111900/moneygram-moves-100-to-the-cloud"
+    },
+    {
+      "category": "AI & Agentic Commerce",
+      "title": "Can AI help corporate clients onboard to bank payment services?",
+      "source": "Finextra",
+      "date": "Dec 8, 2026",
+      "url": "https://www.finextra.com/blogposting/33702/can-ai-help-corporate-clients-onboard-to-bank-payment-services"
     },
     {
       "category": "AI & Fintech",
-      "title": "US Bank names Shankar Arumugavelu chief information and technology officer",
+      "title": "OpenAI Foundation to send fellow to financial health non-profit SaverLife",
       "source": "Finextra",
-      "date": "Dec 7, 2026",
-      "url": "https://www.finextra.com/newsarticle/48866/us-bank-names-shankar-arumugavelu-chief-information-and-technology-officer"
+      "date": "Dec 8, 2026",
+      "url": "https://www.finextra.com/newsarticle/48873/openai-foundation-to-send-fellow-to-financial-health-non-profit-saverlife"
     },
     {
       "category": "AI & Agentic Commerce",
-      "title": "Canada's Interac hit by AI-assisted security incident",
+      "title": "Obin raises $28m to scale agentic transformation across financial services",
       "source": "Finextra",
-      "date": "Dec 7, 2026",
-      "url": "https://www.finextra.com/newsarticle/48865/canadas-interac-hit-by-ai-assisted-security-incident"
-    },
-    {
-      "category": "AI & Agentic Commerce",
-      "title": "AlphaSense inks agreement with Deutsche Bank to deliver AI-powered market intelligence",
-      "source": "Finextra",
-      "date": "Dec 7, 2026",
-      "url": "https://www.finextra.com/pressarticle/111877/alphasense-inks-agreement-with-deutsche-bank-to-deliver-ai-powered-market-intelligence"
-    },
-    {
-      "category": "Settlement & Treasury",
-      "title": "Banks invest in pan-European settlement platform for tokenised assets",
-      "source": "Finextra",
-      "date": "Dec 7, 2026",
-      "url": "https://www.finextra.com/newsarticle/48864/banks-invest-in-pan-european-settlement-platform-for-tokenised-assets"
+      "date": "Dec 8, 2026",
+      "url": "https://www.finextra.com/newsarticle/48872/obin-raises-28m-to-scale-agentic-transformation-across-financial-services"
     },
     {
       "category": "Stablecoins & Digital Money",
-      "title": "Lloyds launches private digital asset wallet for corporate clients",
+      "title": "BlindPay adds Visa and Mastercard card payments for stablecoin funding",
       "source": "Finextra",
-      "date": "Dec 7, 2026",
-      "url": "https://www.finextra.com/newsarticle/48863/lloyds-launches-private-digital-asset-wallet-for-corporate-clients"
+      "date": "Dec 8, 2026",
+      "url": "https://www.finextra.com/pressarticle/111897/blindpay-adds-visa-and-mastercard-card-payments-for-stablecoin-funding"
     },
     {
       "category": "Stablecoins & Digital Money",
-      "title": "UK sets 2028 target for tokenised market rules",
+      "title": "Payward secure conditional approval for national trust bank charter",
       "source": "Finextra",
-      "date": "Dec 7, 2026",
-      "url": "https://www.finextra.com/newsarticle/48862/uk-sets-2028-target-for-tokenised-market-rules"
+      "date": "Dec 8, 2026",
+      "url": "https://www.finextra.com/newsarticle/48871/payward-secure-conditional-approval-for-national-trust-bank-charter"
+    },
+    {
+      "category": "Payment Infrastructure",
+      "title": "Fire launches Sepa instant payments",
+      "source": "Finextra",
+      "date": "Dec 8, 2026",
+      "url": "https://www.finextra.com/pressarticle/111896/fire-launches-sepa-instant-payments"
+    },
+    {
+      "category": "Merchant Payments",
+      "title": "Pliant and Sabre bring virtual card payments to US travel market",
+      "source": "Finextra",
+      "date": "Dec 8, 2026",
+      "url": "https://www.finextra.com/pressarticle/111895/pliant-and-sabre-bring-virtual-card-payments-to-us-travel-market"
     }
   ]
 }
