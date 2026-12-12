@@ -1,75 +1,75 @@
 {
-  "updatedAt": "2026-12-11T05:55:54.097Z",
+  "updatedAt": "2026-12-12T05:54:54.520Z",
   "headlines": [
     {
-      "category": "AI & Agentic Commerce",
-      "title": "LeapXpert brings governed AI agents into client WhatsApp and SMS conversations",
+      "category": "Payments",
+      "title": "Samsung Electronics and Adyen expand partnershp",
       "source": "Finextra",
-      "date": "Dec 8, 2026",
-      "url": "https://www.finextra.com/pressarticle/111904/leapxpert-brings-governed-ai-agents-into-client-whatsapp-and-sms-conversations"
+      "date": "Dec 11, 2026",
+      "url": "https://www.finextra.com/pressarticle/111951/samsung-electronics-and-adyen-expand-partnershp"
     },
     {
       "category": "Payments",
-      "title": "Self Labs introduces Agent Vault",
+      "title": "Amex Offers gets a ChatGPT plugin",
       "source": "Finextra",
-      "date": "Dec 8, 2026",
-      "url": "https://www.finextra.com/pressarticle/111902/self-labs-introduces-agent-vault"
+      "date": "Dec 11, 2026",
+      "url": "https://www.finextra.com/pressarticle/111950/amex-offers-gets-a-chatgpt-plugin"
     },
     {
       "category": "Payments",
-      "title": "MoneyGram moves 100% to the cloud",
+      "title": "BNPL provider Affirm gets FDIC approval to establish a bank",
       "source": "Finextra",
-      "date": "Dec 8, 2026",
-      "url": "https://www.finextra.com/pressarticle/111900/moneygram-moves-100-to-the-cloud"
-    },
-    {
-      "category": "AI & Agentic Commerce",
-      "title": "Can AI help corporate clients onboard to bank payment services?",
-      "source": "Finextra",
-      "date": "Dec 8, 2026",
-      "url": "https://www.finextra.com/blogposting/33702/can-ai-help-corporate-clients-onboard-to-bank-payment-services"
-    },
-    {
-      "category": "AI & Fintech",
-      "title": "OpenAI Foundation to send fellow to financial health non-profit SaverLife",
-      "source": "Finextra",
-      "date": "Dec 8, 2026",
-      "url": "https://www.finextra.com/newsarticle/48873/openai-foundation-to-send-fellow-to-financial-health-non-profit-saverlife"
-    },
-    {
-      "category": "AI & Agentic Commerce",
-      "title": "Obin raises $28m to scale agentic transformation across financial services",
-      "source": "Finextra",
-      "date": "Dec 8, 2026",
-      "url": "https://www.finextra.com/newsarticle/48872/obin-raises-28m-to-scale-agentic-transformation-across-financial-services"
+      "date": "Dec 11, 2026",
+      "url": "https://www.finextra.com/newsarticle/48890/bnpl-provider-affirm-gets-fdic-approval-to-establish-a-bank"
     },
     {
       "category": "Stablecoins & Digital Money",
-      "title": "BlindPay adds Visa and Mastercard card payments for stablecoin funding",
+      "title": "Stablecoins in 2027, Five things the Payments Industry Should be Watching",
       "source": "Finextra",
-      "date": "Dec 8, 2026",
-      "url": "https://www.finextra.com/pressarticle/111897/blindpay-adds-visa-and-mastercard-card-payments-for-stablecoin-funding"
+      "date": "Dec 11, 2026",
+      "url": "https://www.finextra.com/blogposting/33736/stablecoins-in-2027-five-things-the-payments-industry-should-be-watching"
     },
     {
-      "category": "Stablecoins & Digital Money",
-      "title": "Payward secure conditional approval for national trust bank charter",
+      "category": "Payments",
+      "title": "Visa picks France for new European data centre",
       "source": "Finextra",
-      "date": "Dec 8, 2026",
-      "url": "https://www.finextra.com/newsarticle/48871/payward-secure-conditional-approval-for-national-trust-bank-charter"
-    },
-    {
-      "category": "Payment Infrastructure",
-      "title": "Fire launches Sepa instant payments",
-      "source": "Finextra",
-      "date": "Dec 8, 2026",
-      "url": "https://www.finextra.com/pressarticle/111896/fire-launches-sepa-instant-payments"
+      "date": "Dec 11, 2026",
+      "url": "https://www.finextra.com/newsarticle/48889/visa-picks-france-for-new-european-data-centre"
     },
     {
       "category": "Merchant Payments",
-      "title": "Pliant and Sabre bring virtual card payments to US travel market",
+      "title": "Reap and Mosta to lunch stabelcoin business cards in 160 countries",
       "source": "Finextra",
-      "date": "Dec 8, 2026",
-      "url": "https://www.finextra.com/pressarticle/111895/pliant-and-sabre-bring-virtual-card-payments-to-us-travel-market"
+      "date": "Dec 11, 2026",
+      "url": "https://www.finextra.com/pressarticle/111949/reap-and-mosta-to-lunch-stabelcoin-business-cards-in-160-countries"
+    },
+    {
+      "category": "AI & Fintech",
+      "title": "Feedzai and Ciklum join forces on digital onboarding and financial crime prevention",
+      "source": "Finextra",
+      "date": "Dec 11, 2026",
+      "url": "https://www.finextra.com/pressarticle/111948/feedzai-and-ciklum-join-forces-on-digital-onboarding-and-financial-crime-prevention"
+    },
+    {
+      "category": "Payments",
+      "title": "MoonPay connects Ethena Pay's USDe balances to banks",
+      "source": "Finextra",
+      "date": "Dec 11, 2026",
+      "url": "https://www.finextra.com/pressarticle/111947/moonpay-connects-ethena-pays-usde-balances-to-banks"
+    },
+    {
+      "category": "Stablecoins & Digital Money",
+      "title": "The Crypto Trader’s Biggest Threat Is No Longer the Market. It’s AI.",
+      "source": "Finextra",
+      "date": "Dec 11, 2026",
+      "url": "https://www.finextra.com/blogposting/33735/the-crypto-traders-biggest-threat-is-no-longer-the-market-its-ai"
+    },
+    {
+      "category": "Stablecoins & Digital Money",
+      "title": "Mesh buys Aurex to connect stablecoins and Pix in Brazil",
+      "source": "Finextra",
+      "date": "Dec 11, 2026",
+      "url": "https://www.finextra.com/newsarticle/48888/mesh-buys-aurex-to-connect-stablecoins-and-pix-in-brazil"
     }
   ]
 }
