@@ -1,75 +1,75 @@
 {
-  "updatedAt": "2026-12-14T03:48:47.330Z",
+  "updatedAt": "2026-12-15T10:07:22.326Z",
   "headlines": [
     {
-      "category": "Payments",
-      "title": "Samsung Electronics and Adyen expand partnershp",
+      "category": "AI & Fintech",
+      "title": "Umnia Bank partners Atos and Backbase for digital transformation",
       "source": "Finextra",
-      "date": "Dec 11, 2026",
-      "url": "https://www.finextra.com/pressarticle/111951/samsung-electronics-and-adyen-expand-partnershp"
-    },
-    {
-      "category": "Payments",
-      "title": "Amex Offers gets a ChatGPT plugin",
-      "source": "Finextra",
-      "date": "Dec 11, 2026",
-      "url": "https://www.finextra.com/pressarticle/111950/amex-offers-gets-a-chatgpt-plugin"
-    },
-    {
-      "category": "Payments",
-      "title": "BNPL provider Affirm gets FDIC approval to establish a bank",
-      "source": "Finextra",
-      "date": "Dec 11, 2026",
-      "url": "https://www.finextra.com/newsarticle/48890/bnpl-provider-affirm-gets-fdic-approval-to-establish-a-bank"
-    },
-    {
-      "category": "Stablecoins & Digital Money",
-      "title": "Stablecoins in 2027, Five things the Payments Industry Should be Watching",
-      "source": "Finextra",
-      "date": "Dec 11, 2026",
-      "url": "https://www.finextra.com/blogposting/33736/stablecoins-in-2027-five-things-the-payments-industry-should-be-watching"
-    },
-    {
-      "category": "Payments",
-      "title": "Visa picks France for new European data centre",
-      "source": "Finextra",
-      "date": "Dec 11, 2026",
-      "url": "https://www.finextra.com/newsarticle/48889/visa-picks-france-for-new-european-data-centre"
-    },
-    {
-      "category": "Merchant Payments",
-      "title": "Reap and Mosta to lunch stabelcoin business cards in 160 countries",
-      "source": "Finextra",
-      "date": "Dec 11, 2026",
-      "url": "https://www.finextra.com/pressarticle/111949/reap-and-mosta-to-lunch-stabelcoin-business-cards-in-160-countries"
+      "date": "Dec 15, 2026",
+      "url": "https://www.finextra.com/pressarticle/111963/umnia-bank-partners-atos-and-backbase-for-digital-transformation"
     },
     {
       "category": "AI & Fintech",
-      "title": "Feedzai and Ciklum join forces on digital onboarding and financial crime prevention",
+      "title": "UK fintech hiring growth slows in 2026",
       "source": "Finextra",
-      "date": "Dec 11, 2026",
-      "url": "https://www.finextra.com/pressarticle/111948/feedzai-and-ciklum-join-forces-on-digital-onboarding-and-financial-crime-prevention"
+      "date": "Dec 15, 2026",
+      "url": "https://www.finextra.com/newsarticle/48896/uk-fintech-hiring-growth-slows-in-2026"
     },
     {
       "category": "Payments",
-      "title": "MoonPay connects Ethena Pay's USDe balances to banks",
+      "title": "Plaid eyes early 2027 IPO - WSJ",
       "source": "Finextra",
-      "date": "Dec 11, 2026",
-      "url": "https://www.finextra.com/pressarticle/111947/moonpay-connects-ethena-pays-usde-balances-to-banks"
+      "date": "Dec 14, 2026",
+      "url": "https://www.finextra.com/newsarticle/48897/plaid-eyes-early-2027-ipo---wsj"
     },
     {
-      "category": "Stablecoins & Digital Money",
-      "title": "The Crypto Trader’s Biggest Threat Is No Longer the Market. It’s AI.",
+      "category": "AI & Agentic Commerce",
+      "title": "EPI joins Fido Alliance to help develop secure payment standards for agentic commerce",
       "source": "Finextra",
-      "date": "Dec 11, 2026",
-      "url": "https://www.finextra.com/blogposting/33735/the-crypto-traders-biggest-threat-is-no-longer-the-market-its-ai"
+      "date": "Dec 14, 2026",
+      "url": "https://www.finextra.com/pressarticle/111962/epi-joins-fido-alliance-to-help-develop-secure-payment-standards-for-agentic-commerce"
     },
     {
-      "category": "Stablecoins & Digital Money",
-      "title": "Mesh buys Aurex to connect stablecoins and Pix in Brazil",
+      "category": "Merchant Payments",
+      "title": "Tampa Bay Federal Credit Union picks Alkami digital banking platform",
       "source": "Finextra",
-      "date": "Dec 11, 2026",
-      "url": "https://www.finextra.com/newsarticle/48888/mesh-buys-aurex-to-connect-stablecoins-and-pix-in-brazil"
+      "date": "Dec 14, 2026",
+      "url": "https://www.finextra.com/pressarticle/111961/tampa-bay-federal-credit-union-picks-alkami-digital-banking-platform"
+    },
+    {
+      "category": "AI & Agentic Commerce",
+      "title": "Who Pays When an AI Agent Goes Rogue? Liability in Automated Banking",
+      "source": "Finextra",
+      "date": "Dec 14, 2026",
+      "url": "https://www.finextra.com/blogposting/33765/who-pays-when-an-ai-agent-goes-rogue-liability-in-automated-banking"
+    },
+    {
+      "category": "Payments",
+      "title": "Amazon and Santander launch BNPL options in Ireland",
+      "source": "Finextra",
+      "date": "Dec 14, 2026",
+      "url": "https://www.finextra.com/newsarticle/48895/amazon-and-santander-launch-bnpl-options-in-ireland"
+    },
+    {
+      "category": "Payments",
+      "title": "Intermex granted temporary restraining order in Western Union merger transaction suit",
+      "source": "Finextra",
+      "date": "Dec 14, 2026",
+      "url": "https://www.finextra.com/pressarticle/111960/intermex-granted-temporary-restraining-order-in-western-union-merger-transaction-suit"
+    },
+    {
+      "category": "AI & Agentic Commerce",
+      "title": "Lmax Group brings institutional market data to agentic finance",
+      "source": "Finextra",
+      "date": "Dec 14, 2026",
+      "url": "https://www.finextra.com/pressarticle/111959/lmax-group-brings-institutional-market-data-to-agentic-finance"
+    },
+    {
+      "category": "AI & Agentic Commerce",
+      "title": "How E-commerce Vendors Can Match Speed & Agentic Demands With Minimal Friction",
+      "source": "Finextra",
+      "date": "Dec 14, 2026",
+      "url": "https://www.finextra.com/videoarticle/3654/how-e-commerce-vendors-can-match-speed--agentic-demands-with-minimal-friction"
     }
   ]
 }
