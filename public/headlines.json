@@ -1,75 +1,75 @@
 {
-  "updatedAt": "2026-12-16T05:58:46.438Z",
+  "updatedAt": "2026-12-16T21:08:59.289Z",
   "headlines": [
     {
-      "category": "Payments",
-      "title": "Rewards challenger Yonder raises funds for European push",
+      "category": "Stablecoins & Digital Money",
+      "title": "Deep Dive: The NSA’s cryptography warning is a supplier problem for banks, not a bitcoin problem",
       "source": "Finextra",
       "date": "Dec 16, 2026",
-      "url": "https://www.finextra.com/newsarticle/48903/rewards-challenger-yonder-raises-funds-for-european-push"
+      "url": "https://www.finextra.com/blogposting/33803/deep-dive-the-nsas-cryptography-warning-is-a-supplier-problem-for-banks-not-a-bitcoin-problem"
     },
     {
       "category": "Payments",
-      "title": "European Parliament approves new payment rules to protect against fraud",
+      "title": "Banks Aren't Ready to Concede the Commercial Customer",
       "source": "Finextra",
-      "date": "Dec 15, 2026",
-      "url": "https://www.finextra.com/pressarticle/111978/european-parliament-approves-new-payment-rules-to-protect-against-fraud"
+      "date": "Dec 16, 2026",
+      "url": "https://www.finextra.com/blogposting/33800/banks-arent-ready-to-concede-the-commercial-customer"
     },
     {
       "category": "Payments",
-      "title": "HKEX and HKMA launch digital payments option for derivatives after-hours trading",
+      "title": "Nayax teams up with SimplePay in Hungary",
       "source": "Finextra",
-      "date": "Dec 15, 2026",
-      "url": "https://www.finextra.com/pressarticle/111977/hkex-and-hkma-launch-digital-payments-option-for-derivatives-after-hours-trading"
+      "date": "Dec 16, 2026",
+      "url": "https://www.finextra.com/pressarticle/111992/nayax--teams-up-with-simplepay-in-hungary"
     },
     {
       "category": "Payments",
-      "title": "Visa Tap to Phone surpasses one billion transactions",
+      "title": "Ramp raises $3bn at $78bn valuation",
       "source": "Finextra",
-      "date": "Dec 15, 2026",
-      "url": "https://www.finextra.com/pressarticle/111976/visa-tap-to-phone-surpasses-one-billion-transactions"
+      "date": "Dec 16, 2026",
+      "url": "https://www.finextra.com/newsarticle/48908/ramp-raises-3bn-at-78bn-valuation"
     },
     {
       "category": "AI & Agentic Commerce",
-      "title": "Go.AI partners Microsoft to bring private AI infrastructure to financial institutions",
+      "title": "Italian AI accounting platform Sibill raises €25.6m",
       "source": "Finextra",
-      "date": "Dec 15, 2026",
-      "url": "https://www.finextra.com/newsarticle/48900/goai-partners-microsoft-to-bring-private-ai-infrastructure-to-financial-institutions"
+      "date": "Dec 16, 2026",
+      "url": "https://www.finextra.com/pressarticle/111989/italian-ai-accounting-platform-sibill-raises-256m"
     },
     {
       "category": "AI & Fintech",
-      "title": "RepRisk reports deal with global bank",
+      "title": "The Case for Proactive Pessimism",
       "source": "Finextra",
-      "date": "Dec 15, 2026",
-      "url": "https://www.finextra.com/pressarticle/111975/reprisk-reports-deal-with-global-bank"
+      "date": "Dec 16, 2026",
+      "url": "https://www.finextra.com/blogposting/33794/the-case-for-proactive-pessimism"
     },
     {
-      "category": "AI & Agentic Commerce",
-      "title": "Lloyds and Ordnance Survey test AI to match property addresses",
+      "category": "Payments",
+      "title": "The old system isn’t winning because it’s better engineering",
       "source": "Finextra",
-      "date": "Dec 15, 2026",
-      "url": "https://www.finextra.com/newsarticle/48899/lloyds-and-ordnance-survey-test-ai-to-match-property-addresses"
+      "date": "Dec 16, 2026",
+      "url": "https://www.finextra.com/blogposting/33792/the-old-system-isnt-winning-because-its-better-engineering"
     },
     {
-      "category": "AI & Fintech",
-      "title": "Elio Mortgage buys Lendid Loans",
+      "category": "Payments",
+      "title": "Google's revamped Gemini agent gets purchasing power",
       "source": "Finextra",
-      "date": "Dec 15, 2026",
-      "url": "https://www.finextra.com/pressarticle/111973/elio-mortgage-buys-lendid-loans"
+      "date": "Dec 16, 2026",
+      "url": "https://www.finextra.com/newsarticle/48907/googles-revamped-gemini-agent-gets-purchasing-power"
     },
     {
-      "category": "AI & Agentic Commerce",
-      "title": "DTCC brings machine learning to trade reporting analytics",
+      "category": "Payments",
+      "title": "Klarna pays $16m to settle FTC buyer protection case",
       "source": "Finextra",
-      "date": "Dec 15, 2026",
-      "url": "https://www.finextra.com/pressarticle/111972/dtcc-brings-machine-learning-to-trade-reporting-analytics"
+      "date": "Dec 16, 2026",
+      "url": "https://www.finextra.com/newsarticle/48906/klarna-pays-16m-to-settle-ftc-buyer-protection-case"
     },
     {
-      "category": "Stablecoins & Digital Money",
-      "title": "Circle applies for Brazilian license",
+      "category": "Payments",
+      "title": "Acclaim raises $7.4m to build operating system for insurance payments",
       "source": "Finextra",
-      "date": "Dec 15, 2026",
-      "url": "https://www.finextra.com/newsarticle/48898/circle-applies-for-brazilian-license"
+      "date": "Dec 16, 2026",
+      "url": "https://www.finextra.com/pressarticle/111988/acclaim-raises-74m-to-build-operating-system-for-insurance-payments"
     }
   ]
 }
