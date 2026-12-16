@@ -1,75 +1,75 @@
 {
-  "updatedAt": "2026-12-15T10:07:22.326Z",
+  "updatedAt": "2026-12-16T05:58:46.438Z",
   "headlines": [
     {
-      "category": "AI & Fintech",
-      "title": "Umnia Bank partners Atos and Backbase for digital transformation",
+      "category": "Payments",
+      "title": "Rewards challenger Yonder raises funds for European push",
+      "source": "Finextra",
+      "date": "Dec 16, 2026",
+      "url": "https://www.finextra.com/newsarticle/48903/rewards-challenger-yonder-raises-funds-for-european-push"
+    },
+    {
+      "category": "Payments",
+      "title": "European Parliament approves new payment rules to protect against fraud",
       "source": "Finextra",
       "date": "Dec 15, 2026",
-      "url": "https://www.finextra.com/pressarticle/111963/umnia-bank-partners-atos-and-backbase-for-digital-transformation"
+      "url": "https://www.finextra.com/pressarticle/111978/european-parliament-approves-new-payment-rules-to-protect-against-fraud"
+    },
+    {
+      "category": "Payments",
+      "title": "HKEX and HKMA launch digital payments option for derivatives after-hours trading",
+      "source": "Finextra",
+      "date": "Dec 15, 2026",
+      "url": "https://www.finextra.com/pressarticle/111977/hkex-and-hkma-launch-digital-payments-option-for-derivatives-after-hours-trading"
+    },
+    {
+      "category": "Payments",
+      "title": "Visa Tap to Phone surpasses one billion transactions",
+      "source": "Finextra",
+      "date": "Dec 15, 2026",
+      "url": "https://www.finextra.com/pressarticle/111976/visa-tap-to-phone-surpasses-one-billion-transactions"
+    },
+    {
+      "category": "AI & Agentic Commerce",
+      "title": "Go.AI partners Microsoft to bring private AI infrastructure to financial institutions",
+      "source": "Finextra",
+      "date": "Dec 15, 2026",
+      "url": "https://www.finextra.com/newsarticle/48900/goai-partners-microsoft-to-bring-private-ai-infrastructure-to-financial-institutions"
     },
     {
       "category": "AI & Fintech",
-      "title": "UK fintech hiring growth slows in 2026",
+      "title": "RepRisk reports deal with global bank",
       "source": "Finextra",
       "date": "Dec 15, 2026",
-      "url": "https://www.finextra.com/newsarticle/48896/uk-fintech-hiring-growth-slows-in-2026"
-    },
-    {
-      "category": "Payments",
-      "title": "Plaid eyes early 2027 IPO - WSJ",
-      "source": "Finextra",
-      "date": "Dec 14, 2026",
-      "url": "https://www.finextra.com/newsarticle/48897/plaid-eyes-early-2027-ipo---wsj"
+      "url": "https://www.finextra.com/pressarticle/111975/reprisk-reports-deal-with-global-bank"
     },
     {
       "category": "AI & Agentic Commerce",
-      "title": "EPI joins Fido Alliance to help develop secure payment standards for agentic commerce",
+      "title": "Lloyds and Ordnance Survey test AI to match property addresses",
       "source": "Finextra",
-      "date": "Dec 14, 2026",
-      "url": "https://www.finextra.com/pressarticle/111962/epi-joins-fido-alliance-to-help-develop-secure-payment-standards-for-agentic-commerce"
+      "date": "Dec 15, 2026",
+      "url": "https://www.finextra.com/newsarticle/48899/lloyds-and-ordnance-survey-test-ai-to-match-property-addresses"
     },
     {
-      "category": "Merchant Payments",
-      "title": "Tampa Bay Federal Credit Union picks Alkami digital banking platform",
+      "category": "AI & Fintech",
+      "title": "Elio Mortgage buys Lendid Loans",
       "source": "Finextra",
-      "date": "Dec 14, 2026",
-      "url": "https://www.finextra.com/pressarticle/111961/tampa-bay-federal-credit-union-picks-alkami-digital-banking-platform"
-    },
-    {
-      "category": "AI & Agentic Commerce",
-      "title": "Who Pays When an AI Agent Goes Rogue? Liability in Automated Banking",
-      "source": "Finextra",
-      "date": "Dec 14, 2026",
-      "url": "https://www.finextra.com/blogposting/33765/who-pays-when-an-ai-agent-goes-rogue-liability-in-automated-banking"
-    },
-    {
-      "category": "Payments",
-      "title": "Amazon and Santander launch BNPL options in Ireland",
-      "source": "Finextra",
-      "date": "Dec 14, 2026",
-      "url": "https://www.finextra.com/newsarticle/48895/amazon-and-santander-launch-bnpl-options-in-ireland"
-    },
-    {
-      "category": "Payments",
-      "title": "Intermex granted temporary restraining order in Western Union merger transaction suit",
-      "source": "Finextra",
-      "date": "Dec 14, 2026",
-      "url": "https://www.finextra.com/pressarticle/111960/intermex-granted-temporary-restraining-order-in-western-union-merger-transaction-suit"
+      "date": "Dec 15, 2026",
+      "url": "https://www.finextra.com/pressarticle/111973/elio-mortgage-buys-lendid-loans"
     },
     {
       "category": "AI & Agentic Commerce",
-      "title": "Lmax Group brings institutional market data to agentic finance",
+      "title": "DTCC brings machine learning to trade reporting analytics",
       "source": "Finextra",
-      "date": "Dec 14, 2026",
-      "url": "https://www.finextra.com/pressarticle/111959/lmax-group-brings-institutional-market-data-to-agentic-finance"
+      "date": "Dec 15, 2026",
+      "url": "https://www.finextra.com/pressarticle/111972/dtcc-brings-machine-learning-to-trade-reporting-analytics"
     },
     {
-      "category": "AI & Agentic Commerce",
-      "title": "How E-commerce Vendors Can Match Speed & Agentic Demands With Minimal Friction",
+      "category": "Stablecoins & Digital Money",
+      "title": "Circle applies for Brazilian license",
       "source": "Finextra",
-      "date": "Dec 14, 2026",
-      "url": "https://www.finextra.com/videoarticle/3654/how-e-commerce-vendors-can-match-speed--agentic-demands-with-minimal-friction"
+      "date": "Dec 15, 2026",
+      "url": "https://www.finextra.com/newsarticle/48898/circle-applies-for-brazilian-license"
     }
   ]
 }
