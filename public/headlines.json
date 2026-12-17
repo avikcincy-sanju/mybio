@@ -1,75 +1,75 @@
 {
-  "updatedAt": "2026-12-16T21:08:59.289Z",
+  "updatedAt": "2026-12-17T17:56:48.161Z",
   "headlines": [
     {
+      "category": "Merchant Payments",
+      "title": "Revolut launches credit cards in the UK",
+      "source": "Finextra",
+      "date": "Dec 17, 2026",
+      "url": "https://www.finextra.com/newsarticle/48913/revolut-launches-credit-cards-in-the-uk"
+    },
+    {
       "category": "Stablecoins & Digital Money",
-      "title": "Deep Dive: The NSA’s cryptography warning is a supplier problem for banks, not a bitcoin problem",
+      "title": "Robinhood files for OCC national trust bank charter in crypto custody move",
       "source": "Finextra",
-      "date": "Dec 16, 2026",
-      "url": "https://www.finextra.com/blogposting/33803/deep-dive-the-nsas-cryptography-warning-is-a-supplier-problem-for-banks-not-a-bitcoin-problem"
+      "date": "Dec 17, 2026",
+      "url": "https://www.finextra.com/newsarticle/48911/robinhood-files-for-occ-national-trust-bank-charter-in-crypto-custody-move"
     },
     {
-      "category": "Payments",
-      "title": "Banks Aren't Ready to Concede the Commercial Customer",
+      "category": "Merchant Payments",
+      "title": "Klover brings BNPL beyond the checkout page",
       "source": "Finextra",
-      "date": "Dec 16, 2026",
-      "url": "https://www.finextra.com/blogposting/33800/banks-arent-ready-to-concede-the-commercial-customer"
+      "date": "Dec 17, 2026",
+      "url": "https://www.finextra.com/pressarticle/111993/klover-brings-bnpl-beyond-the-checkout-page"
     },
     {
-      "category": "Payments",
-      "title": "Nayax teams up with SimplePay in Hungary",
+      "category": "Stablecoins & Digital Money",
+      "title": "Paystand unlocks commercial stablecoin adoption across B2B payment network",
       "source": "Finextra",
-      "date": "Dec 16, 2026",
-      "url": "https://www.finextra.com/pressarticle/111992/nayax--teams-up-with-simplepay-in-hungary"
-    },
-    {
-      "category": "Payments",
-      "title": "Ramp raises $3bn at $78bn valuation",
-      "source": "Finextra",
-      "date": "Dec 16, 2026",
-      "url": "https://www.finextra.com/newsarticle/48908/ramp-raises-3bn-at-78bn-valuation"
+      "date": "Dec 17, 2026",
+      "url": "https://www.finextra.com/pressarticle/112000/paystand-unlocks-commercial-stablecoin-adoption-across-b2b-payment-network"
     },
     {
       "category": "AI & Agentic Commerce",
-      "title": "Italian AI accounting platform Sibill raises €25.6m",
+      "title": "Visa Agentic Ready programme across Cemea",
       "source": "Finextra",
-      "date": "Dec 16, 2026",
-      "url": "https://www.finextra.com/pressarticle/111989/italian-ai-accounting-platform-sibill-raises-256m"
+      "date": "Dec 17, 2026",
+      "url": "https://www.finextra.com/pressarticle/111999/visa-agentic-ready-programme-across-cemea"
     },
     {
-      "category": "AI & Fintech",
-      "title": "The Case for Proactive Pessimism",
+      "category": "Merchant Payments",
+      "title": "NatWest opens Nectar credit card to new customers",
       "source": "Finextra",
-      "date": "Dec 16, 2026",
-      "url": "https://www.finextra.com/blogposting/33794/the-case-for-proactive-pessimism"
-    },
-    {
-      "category": "Payments",
-      "title": "The old system isn’t winning because it’s better engineering",
-      "source": "Finextra",
-      "date": "Dec 16, 2026",
-      "url": "https://www.finextra.com/blogposting/33792/the-old-system-isnt-winning-because-its-better-engineering"
+      "date": "Dec 17, 2026",
+      "url": "https://www.finextra.com/pressarticle/111998/natwest-opens-nectar-credit-card-to-new-customers"
     },
     {
       "category": "Payments",
-      "title": "Google's revamped Gemini agent gets purchasing power",
+      "title": "Latvijas Banka issues payment institution license to Baltic Pay SIA",
       "source": "Finextra",
-      "date": "Dec 16, 2026",
-      "url": "https://www.finextra.com/newsarticle/48907/googles-revamped-gemini-agent-gets-purchasing-power"
+      "date": "Dec 17, 2026",
+      "url": "https://www.finextra.com/pressarticle/111997/latvijas-banka-issues-payment-institution-license-to-baltic-pay-sia"
     },
     {
       "category": "Payments",
-      "title": "Klarna pays $16m to settle FTC buyer protection case",
+      "title": "Ebanx partners with Booking.com to expand payment access for Brazilian travellers",
       "source": "Finextra",
-      "date": "Dec 16, 2026",
-      "url": "https://www.finextra.com/newsarticle/48906/klarna-pays-16m-to-settle-ftc-buyer-protection-case"
+      "date": "Dec 17, 2026",
+      "url": "https://www.finextra.com/pressarticle/111995/ebanx-partners-with-bookingcom-to-expand-payment-access-for-brazilian-travellers"
     },
     {
       "category": "Payments",
-      "title": "Acclaim raises $7.4m to build operating system for insurance payments",
+      "title": "New FINTRAC business address requirements for Canadian MSBs: what you need to know",
       "source": "Finextra",
-      "date": "Dec 16, 2026",
-      "url": "https://www.finextra.com/pressarticle/111988/acclaim-raises-74m-to-build-operating-system-for-insurance-payments"
+      "date": "Dec 17, 2026",
+      "url": "https://www.finextra.com/blogposting/33811/new-fintrac-business-address-requirements-for-canadian-msbs-what-you-need-to-know"
+    },
+    {
+      "category": "Payments",
+      "title": "When Machines Defraud Other Machines: Why Banks Are Facing an Entirely New Category of Fraud",
+      "source": "Finextra",
+      "date": "Dec 17, 2026",
+      "url": "https://www.finextra.com/blogposting/33810/when-machines-defraud-other-machines-why-banks-are-facing-an-entirely-new-category-of-fraud"
     }
   ]
 }
