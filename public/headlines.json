@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-18T17:44:12.297Z",
+  "updatedAt": "2026-12-19T17:09:15.492Z",
   "headlines": [
+    {
+      "category": "Payments",
+      "title": "Bunq wins regulatory green light in Canada",
+      "source": "Finextra",
+      "date": "Dec 18, 2026",
+      "url": "https://www.finextra.com/newsarticle/48919/bunq-wins-regulatory-green-light-in-canada"
+    },
     {
       "category": "AI & Fintech",
       "title": "Fiserv takes on quantum cyber threat with new security practice",
@@ -63,13 +70,6 @@
       "source": "Finextra",
       "date": "Dec 18, 2026",
       "url": "https://www.finextra.com/blogposting/33818/robinhoods-second-charter-bid-is-about-crypto-custody-not-deposits--what-it-means-for-banks"
-    },
-    {
-      "category": "Stablecoins & Digital Money",
-      "title": "US Bank completes first stablecoin-enabled fund subscription",
-      "source": "Finextra",
-      "date": "Dec 17, 2026",
-      "url": "https://www.finextra.com/pressarticle/112003/us-bank-completes-first-stablecoin-enabled-fund-subscription"
     }
   ]
 }
