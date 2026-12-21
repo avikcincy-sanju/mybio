@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-20T17:22:06.724Z",
+  "updatedAt": "2026-12-21T21:07:17.644Z",
   "headlines": [
+    {
+      "category": "Stablecoins & Digital Money",
+      "title": "Mashreq and Aquanow partner to bring cryptocurrency trading to Mashreq Mobile",
+      "source": "Finextra",
+      "date": "Dec 21, 2026",
+      "url": "https://www.finextra.com/pressarticle/112009/mashreq-and-aquanow-partner-to-bring-cryptocurrency-trading-to-mashreq-mobile"
+    },
+    {
+      "category": "Stablecoins & Digital Money",
+      "title": "Raiffeisen Bank International pilots cross-border stablecoin payments",
+      "source": "Finextra",
+      "date": "Dec 21, 2026",
+      "url": "https://www.finextra.com/newsarticle/48920/raiffeisen-bank-international-pilots-cross-border-stablecoin-payments"
+    },
+    {
+      "category": "Payments",
+      "title": "\"Loyalty Is an Outcome\": Why Affluent Offerings Need to Be Reimagined",
+      "source": "Finextra",
+      "date": "Dec 21, 2026",
+      "url": "https://www.finextra.com/videoarticle/3656/loyalty-is-an-outcome-why-affluent-offerings-need-to-be-reimagined"
+    },
     {
       "category": "Payments",
       "title": "Bunq wins regulatory green light in Canada",
@@ -49,27 +70,6 @@
       "source": "Finextra",
       "date": "Dec 18, 2026",
       "url": "https://www.finextra.com/blogposting/33823/stablecoins-can-move-in-minutes-getting-the-money-into-your-bank-account-takes-a-day"
-    },
-    {
-      "category": "Payments",
-      "title": "Top 2027 Predictions for Commercial Payments",
-      "source": "Finextra",
-      "date": "Dec 18, 2026",
-      "url": "https://www.finextra.com/blogposting/33821/top-2027-predictions-for-commercial-payments"
-    },
-    {
-      "category": "Payments",
-      "title": "Finextra & Volante release the sixth edition of The Payments Modernisation Survey",
-      "source": "Finextra",
-      "date": "Dec 18, 2026",
-      "url": "https://www.finextra.com/newsarticle/48914/finextra--volante-release-the-sixth-edition-of-the-payments-modernisation-survey"
-    },
-    {
-      "category": "Stablecoins & Digital Money",
-      "title": "Robinhood's Second Charter Bid Is About Crypto Custody, Not Deposits | What It Means for Banks",
-      "source": "Finextra",
-      "date": "Dec 18, 2026",
-      "url": "https://www.finextra.com/blogposting/33818/robinhoods-second-charter-bid-is-about-crypto-custody-not-deposits--what-it-means-for-banks"
     }
   ]
 }
