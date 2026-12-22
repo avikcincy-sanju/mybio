@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-21T21:07:17.644Z",
+  "updatedAt": "2026-12-22T19:23:52.740Z",
   "headlines": [
+    {
+      "category": "AI & Agentic Commerce",
+      "title": "Amazon has partnered with Instinct to bring agentic commerce into shopping",
+      "source": "Finextra",
+      "date": "Dec 22, 2026",
+      "url": "https://www.finextra.com/newsarticle/48922/amazon-has-partnered-with-instinct-to-bring-agentic-commerce-into-shopping"
+    },
+    {
+      "category": "AI & Agentic Commerce",
+      "title": "Checkout.com and Twin partner to power agentic commerce in Europe",
+      "source": "Finextra",
+      "date": "Dec 22, 2026",
+      "url": "https://www.finextra.com/pressarticle/112011/checkoutcom-and-twin-partner-to-power-agentic-commerce-in-europe"
+    },
+    {
+      "category": "Stablecoins & Digital Money",
+      "title": "MoonPay launches MoonPay Cards, offering stablecoin payments",
+      "source": "Finextra",
+      "date": "Dec 22, 2026",
+      "url": "https://www.finextra.com/pressarticle/112010/moonpay-launches-moonpay-cards-offering-stablecoin-payments"
+    },
     {
       "category": "Stablecoins & Digital Money",
       "title": "Mashreq and Aquanow partner to bring cryptocurrency trading to Mashreq Mobile",
@@ -49,27 +70,6 @@
       "source": "Finextra",
       "date": "Dec 18, 2026",
       "url": "https://www.finextra.com/newsarticle/48917/block-agrees-964m-settlement-over-cash-app-aml-failures"
-    },
-    {
-      "category": "Stablecoins & Digital Money",
-      "title": "Bitget secures full Licence from Dubai's Virtual Assets Regulatory Authority",
-      "source": "Finextra",
-      "date": "Dec 18, 2026",
-      "url": "https://www.finextra.com/pressarticle/112005/bitget-secures-full-licence-from-dubais-virtual-assets-regulatory-authority"
-    },
-    {
-      "category": "AI & Fintech",
-      "title": "From Worker to Consumer. The Silent Shift that Redefined Prosperity",
-      "source": "Finextra",
-      "date": "Dec 18, 2026",
-      "url": "https://www.finextra.com/blogposting/33824/from-worker-to-consumer-the-silent-shift-that-redefined-prosperity"
-    },
-    {
-      "category": "Stablecoins & Digital Money",
-      "title": "Stablecoins can move in minutes. Getting the money into your bank account takes a day",
-      "source": "Finextra",
-      "date": "Dec 18, 2026",
-      "url": "https://www.finextra.com/blogposting/33823/stablecoins-can-move-in-minutes-getting-the-money-into-your-bank-account-takes-a-day"
     }
   ]
 }
