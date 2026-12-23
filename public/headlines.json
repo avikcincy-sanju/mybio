@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-22T19:23:52.740Z",
+  "updatedAt": "2026-12-23T19:03:58.470Z",
   "headlines": [
+    {
+      "category": "Stablecoins & Digital Money",
+      "title": "South Korea’s Kakao Pay explores won-backed stablecoin with Coinbase",
+      "source": "Finextra",
+      "date": "Dec 23, 2026",
+      "url": "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase"
+    },
+    {
+      "category": "Stablecoins & Digital Money",
+      "title": "Bybit Pay introduces crypto bill payments in selected LATAM markets",
+      "source": "Finextra",
+      "date": "Dec 23, 2026",
+      "url": "https://www.finextra.com/pressarticle/112012/bybit-pay-introduces-crypto-bill-payments-in-selected-latam-markets"
+    },
+    {
+      "category": "Payments",
+      "title": "Stripe becomes first global EMA to join Swish",
+      "source": "Finextra",
+      "date": "Dec 23, 2026",
+      "url": "https://www.finextra.com/pressarticle/112013/stripe-becomes-first-global-ema-to-join-swish"
+    },
     {
       "category": "AI & Agentic Commerce",
       "title": "Amazon has partnered with Instinct to bring agentic commerce into shopping",
@@ -49,27 +70,6 @@
       "source": "Finextra",
       "date": "Dec 18, 2026",
       "url": "https://www.finextra.com/newsarticle/48919/bunq-wins-regulatory-green-light-in-canada"
-    },
-    {
-      "category": "AI & Fintech",
-      "title": "Fiserv takes on quantum cyber threat with new security practice",
-      "source": "Finextra",
-      "date": "Dec 18, 2026",
-      "url": "https://www.finextra.com/pressarticle/112007/fiserv-takes-on-quantum-cyber-threat-with-new-security-practice"
-    },
-    {
-      "category": "AI & Agentic Commerce",
-      "title": "The Invisible Heist: The Day AI Brought Banks To Their Knees",
-      "source": "Finextra",
-      "date": "Dec 18, 2026",
-      "url": "https://www.finextra.com/blogposting/33829/the-invisible-heist-the-day-ai-brought-banks-to-their-knees"
-    },
-    {
-      "category": "Settlement & Treasury",
-      "title": "Block agrees $964m settlement over Cash App AML failures",
-      "source": "Finextra",
-      "date": "Dec 18, 2026",
-      "url": "https://www.finextra.com/newsarticle/48917/block-agrees-964m-settlement-over-cash-app-aml-failures"
     }
   ]
 }
