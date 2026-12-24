@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-23T19:03:58.470Z",
+  "updatedAt": "2026-12-24T18:50:41.218Z",
   "headlines": [
+    {
+      "category": "Payments",
+      "title": "Santander's Getnet offers Tap to Pay on iPhone in Spain",
+      "source": "Finextra",
+      "date": "Dec 24, 2026",
+      "url": "https://www.finextra.com/pressarticle/112014/santanders-getnet-offers-tap-to-pay-on-iphone-in-spain"
+    },
+    {
+      "category": "Payments",
+      "title": "Paysera launches Visa+, letting clients receive money by mobile number",
+      "source": "Finextra",
+      "date": "Dec 24, 2026",
+      "url": "https://www.finextra.com/pressarticle/112015/paysera-launches-visa-letting-clients-receive-money-by-mobile-number"
+    },
+    {
+      "category": "Payments",
+      "title": "Finextra's year in review",
+      "source": "Finextra",
+      "date": "Dec 24, 2026",
+      "url": "https://www.finextra.com/newsarticle/48910/finextras-year-in-review"
+    },
     {
       "category": "Stablecoins & Digital Money",
       "title": "South Korea’s Kakao Pay explores won-backed stablecoin with Coinbase",
@@ -49,27 +70,6 @@
       "source": "Finextra",
       "date": "Dec 21, 2026",
       "url": "https://www.finextra.com/pressarticle/112009/mashreq-and-aquanow-partner-to-bring-cryptocurrency-trading-to-mashreq-mobile"
-    },
-    {
-      "category": "Stablecoins & Digital Money",
-      "title": "Raiffeisen Bank International pilots cross-border stablecoin payments",
-      "source": "Finextra",
-      "date": "Dec 21, 2026",
-      "url": "https://www.finextra.com/newsarticle/48920/raiffeisen-bank-international-pilots-cross-border-stablecoin-payments"
-    },
-    {
-      "category": "Payments",
-      "title": "\"Loyalty Is an Outcome\": Why Affluent Offerings Need to Be Reimagined",
-      "source": "Finextra",
-      "date": "Dec 21, 2026",
-      "url": "https://www.finextra.com/videoarticle/3656/loyalty-is-an-outcome-why-affluent-offerings-need-to-be-reimagined"
-    },
-    {
-      "category": "Payments",
-      "title": "Bunq wins regulatory green light in Canada",
-      "source": "Finextra",
-      "date": "Dec 18, 2026",
-      "url": "https://www.finextra.com/newsarticle/48919/bunq-wins-regulatory-green-light-in-canada"
     }
   ]
 }
